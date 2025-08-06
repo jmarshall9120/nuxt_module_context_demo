@@ -1,0 +1,10 @@
+{
+  "name": "@mypackage/core",
+  "version": "0.0.1",
+  "main": "./module.ts",
+  "exports": {
+    "./runtime/server/mock-handler": "./runtime/server/mock-handler.ts",
+    ".": "./module.ts"
+  },
+  "type": "module"
+}
